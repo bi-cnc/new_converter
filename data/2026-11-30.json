@@ -1,0 +1,127 @@
+{
+  "date": "2026-11-30",
+  "CZK": {
+    "rate": 1,
+    "quantity": 1
+  },
+  "AUD": {
+    "rate": 14.807,
+    "quantity": 1.0
+  },
+  "BRL": {
+    "rate": 4.029,
+    "quantity": 1.0
+  },
+  "CNY": {
+    "rate": 3.368,
+    "quantity": 1.0
+  },
+  "DKK": {
+    "rate": 3.266,
+    "quantity": 1.0
+  },
+  "EUR": {
+    "rate": 24.41,
+    "quantity": 1.0
+  },
+  "PHP": {
+    "rate": 35.143,
+    "quantity": 100.0
+  },
+  "HKD": {
+    "rate": 2.86,
+    "quantity": 1.0
+  },
+  "INR": {
+    "rate": 24.271,
+    "quantity": 100.0
+  },
+  "IDR": {
+    "rate": 1.218,
+    "quantity": 1000.0
+  },
+  "ISK": {
+    "rate": 17.792,
+    "quantity": 100.0
+  },
+  "ILS": {
+    "rate": 6.762,
+    "quantity": 1.0
+  },
+  "JPY": {
+    "rate": 14.035,
+    "quantity": 100.0
+  },
+  "ZAR": {
+    "rate": 1.283,
+    "quantity": 1.0
+  },
+  "CAD": {
+    "rate": 15.693,
+    "quantity": 1.0
+  },
+  "KRW": {
+    "rate": 1.684,
+    "quantity": 100.0
+  },
+  "HUF": {
+    "rate": 6.598,
+    "quantity": 100.0
+  },
+  "MYR": {
+    "rate": 5.431,
+    "quantity": 1.0
+  },
+  "MXN": {
+    "rate": 1.136,
+    "quantity": 1.0
+  },
+  "XDR": {
+    "rate": 30.06,
+    "quantity": 1.0
+  },
+  "NOK": {
+    "rate": 2.278,
+    "quantity": 1.0
+  },
+  "NZD": {
+    "rate": 12.16,
+    "quantity": 1.0
+  },
+  "PLN": {
+    "rate": 5.454,
+    "quantity": 1.0
+  },
+  "RON": {
+    "rate": 4.567,
+    "quantity": 1.0
+  },
+  "SGD": {
+    "rate": 17.346,
+    "quantity": 1.0
+  },
+  "SEK": {
+    "rate": 2.173,
+    "quantity": 1.0
+  },
+  "CHF": {
+    "rate": 26.673,
+    "quantity": 1.0
+  },
+  "THB": {
+    "rate": 66.081,
+    "quantity": 100.0
+  },
+  "TRY": {
+    "rate": 44.091,
+    "quantity": 100.0
+  },
+  "USD": {
+    "rate": 22.404,
+    "quantity": 1.0
+  },
+  "GBP": {
+    "rate": 29.229,
+    "quantity": 1.0
+  }
+}
