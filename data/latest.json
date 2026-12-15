@@ -1,103 +1,103 @@
 {
-  "date": "2026-12-10",
+  "date": "2026-12-14",
   "CZK": {
     "rate": 1,
     "quantity": 1
   },
   "AUD": {
-    "rate": 14.844,
+    "rate": 14.777,
     "quantity": 1.0
   },
   "BRL": {
-    "rate": 3.942,
+    "rate": 3.95,
     "quantity": 1.0
   },
   "CNY": {
-    "rate": 3.379,
+    "rate": 3.406,
     "quantity": 1.0
   },
   "DKK": {
-    "rate": 3.274,
+    "rate": 3.279,
     "quantity": 1.0
   },
   "EUR": {
-    "rate": 24.47,
+    "rate": 24.51,
     "quantity": 1.0
   },
   "PHP": {
-    "rate": 35.2,
+    "rate": 35.545,
     "quantity": 100.0
   },
   "HKD": {
-    "rate": 2.879,
+    "rate": 2.909,
     "quantity": 1.0
   },
   "INR": {
-    "rate": 24.303,
+    "rate": 24.721,
     "quantity": 100.0
   },
   "IDR": {
-    "rate": 1.228,
+    "rate": 1.238,
     "quantity": 1000.0
   },
   "ISK": {
-    "rate": 17.887,
+    "rate": 17.917,
     "quantity": 100.0
   },
   "ILS": {
-    "rate": 6.87,
+    "rate": 6.864,
     "quantity": 1.0
   },
   "JPY": {
-    "rate": 13.985,
+    "rate": 14.076,
     "quantity": 100.0
   },
   "ZAR": {
-    "rate": 1.294,
+    "rate": 1.297,
     "quantity": 1.0
   },
   "CAD": {
-    "rate": 15.759,
+    "rate": 15.807,
     "quantity": 1.0
   },
   "KRW": {
-    "rate": 1.706,
+    "rate": 1.72,
     "quantity": 100.0
   },
   "HUF": {
-    "rate": 6.655,
+    "rate": 6.658,
     "quantity": 100.0
   },
   "MYR": {
-    "rate": 5.437,
+    "rate": 5.46,
     "quantity": 1.0
   },
   "MXN": {
-    "rate": 1.137,
+    "rate": 1.144,
     "quantity": 1.0
   },
   "XDR": {
-    "rate": 30.165,
+    "rate": 30.434,
     "quantity": 1.0
   },
   "NOK": {
-    "rate": 2.298,
+    "rate": 2.275,
     "quantity": 1.0
   },
   "NZD": {
-    "rate": 12.192,
+    "rate": 12.229,
     "quantity": 1.0
   },
   "PLN": {
-    "rate": 5.486,
+    "rate": 5.489,
     "quantity": 1.0
   },
   "RON": {
-    "rate": 4.575,
+    "rate": 4.582,
     "quantity": 1.0
   },
   "SGD": {
-    "rate": 17.436,
+    "rate": 17.544,
     "quantity": 1.0
   },
   "SEK": {
@@ -105,23 +105,23 @@
     "quantity": 1.0
   },
   "CHF": {
-    "rate": 26.245,
+    "rate": 26.335,
     "quantity": 1.0
   },
   "THB": {
-    "rate": 66.564,
+    "rate": 66.909,
     "quantity": 100.0
   },
   "TRY": {
-    "rate": 44.123,
+    "rate": 44.483,
     "quantity": 100.0
   },
   "USD": {
-    "rate": 22.546,
+    "rate": 22.789,
     "quantity": 1.0
   },
   "GBP": {
-    "rate": 29.34,
+    "rate": 29.341,
     "quantity": 1.0
   }
 }
